@@ -8,5 +8,5 @@
 
 [home]: https://github.com/Cheos137/baastiMod/wiki/Home
 [features]: https://github.com/Cheos137/baastiMod/wiki/Features
-[undying]: https://github.com/Cheos137/baastiMod/wiki/User-manual
+[undying]: https://github.com/Cheos137/baastiMod/wiki/Undying
 [rocketboost]: https://github.com/Cheos137/baastiMod/wiki/Rocketboost
