@@ -1,8 +1,8 @@
-## baastiMod
+# baastiMod
 * [Home][home]
 * [Feature list][features]
 
-## Features
+# Features
 * [Undying][undying]
 * [Rocketboost][rocketboost]
 
